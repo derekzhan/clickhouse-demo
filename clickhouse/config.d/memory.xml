@@ -1,0 +1,10 @@
+<yandex>
+    <profiles>
+        <default>
+            <!-- 0 = no explicit limit; ensure host/container has enough RAM -->
+            <max_memory_usage>0</max_memory_usage>
+            <max_memory_usage_for_user>0</max_memory_usage_for_user>
+            <max_memory_usage_for_all_queries>0</max_memory_usage_for_all_queries>
+        </default>
+    </profiles>
+</yandex>
